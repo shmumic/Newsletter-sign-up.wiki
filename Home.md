@@ -1,6 +1,7 @@
 The newsletter sign-up page allows potential Gr8ful users to get updates about the project current state of affairs. 
-The page was deployed on Heroku server using GIT and is power via Node.Js and Mail Chimp API. 
-This is an open-source project feel free to clone\download. 
+The page is currently online and available [here](https://gr8fulnewletter.herokuapp.com/)
+ 
+This is an open-source project feel free to clone\download and re-use it as you wish. 
 
 Usage: 
 In the app.js change:
@@ -11,4 +12,8 @@ In the app.js change:
 
 Deploy on Heroku or any other hosting server. 
 
-Cheers. 
+Cheers!!
+
+
+
+
