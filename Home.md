@@ -9,11 +9,11 @@ In the app.js file change the following request parmaters sent to mail chimp:
 
 1. The API endpoint domain controller and audience ID:
 
-`  **url**: "https:/**<your dc>**.api.mailchimp.com/3.0/lists/**<you audience id>**" `
+`  url: "https:/<your dc>.api.mailchimp.com/3.0/lists/<you audience id>" `
 
 2.The authancation API key: 
 
-` **Authorization**: "anyusername **<your api key>**"`
+` Authorization : "<anyusername> <your api key>"`
 
 Deploy on Heroku or any other hosting server. 
 
