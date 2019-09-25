@@ -1,11 +1,13 @@
 # About
 The newsletter sign-up page allows potential Gr8ful users to get updates about the project current state of affairs. 
+
 The page is currently online and available [here](https://gr8fulnewletter.herokuapp.com/)
  
+
+## Usage 
 This is an open-source project feel free to clone\download and re-use it as you wish. 
 
-## Usage: 
-In the app.js file change the following request parmaters sent to mail chimp:
+To use the the page for your own newsletter list change the following request parmaters sent to mail chimp found the app.js file:
 
 1. The API endpoint domain controller and audience ID:
 
@@ -18,6 +20,7 @@ In the app.js file change the following request parmaters sent to mail chimp:
 Deploy on Heroku or any other hosting server. 
 
 Cheers!!
+
 
 
 
